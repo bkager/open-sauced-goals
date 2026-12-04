@@ -1,32 +1,32 @@
 [
   {
     "full_name": "aws-samples/amazon-bedrock-samples",
-    "stargazers_count": 1538,
-    "open_issues_count": 139,
-    "forks_count": 753
+    "stargazers_count": 1543,
+    "open_issues_count": 140,
+    "forks_count": 754
   },
   {
     "full_name": "openai/openai-cookbook",
-    "stargazers_count": 77592,
-    "open_issues_count": 384,
-    "forks_count": 13106
+    "stargazers_count": 77635,
+    "open_issues_count": 381,
+    "forks_count": 13105
   },
   {
     "full_name": "homeport/termshot",
     "stargazers_count": 990,
-    "open_issues_count": 34,
-    "forks_count": 41
+    "open_issues_count": 32,
+    "forks_count": 40
   },
   {
     "full_name": "charmbracelet/freeze",
-    "stargazers_count": 4928,
+    "stargazers_count": 4932,
     "open_issues_count": 81,
-    "forks_count": 112
+    "forks_count": 113
   },
   {
     "full_name": "freeCodeCamp/how-to-contribute-to-open-source",
     "stargazers_count": 9355,
-    "open_issues_count": 100,
+    "open_issues_count": 101,
     "forks_count": 1866
   },
   {
@@ -37,39 +37,39 @@
   },
   {
     "full_name": "klembot/twinejs",
-    "stargazers_count": 2969,
-    "open_issues_count": 271,
-    "forks_count": 426
+    "stargazers_count": 2972,
+    "open_issues_count": 273,
+    "forks_count": 427
   },
   {
     "full_name": "expressjs/body-parser",
-    "stargazers_count": 5505,
-    "open_issues_count": 55,
-    "forks_count": 808
+    "stargazers_count": 5506,
+    "open_issues_count": 53,
+    "forks_count": 809
   },
   {
     "full_name": "expressjs/morgan",
-    "stargazers_count": 8203,
+    "stargazers_count": 8204,
     "open_issues_count": 29,
     "forks_count": 575
   },
   {
     "full_name": "ghosh/uiGradients",
-    "stargazers_count": 6035,
+    "stargazers_count": 6036,
     "open_issues_count": 192,
-    "forks_count": 1392
+    "forks_count": 1391
   },
   {
     "full_name": "mwaskom/seaborn",
-    "stargazers_count": 14129,
-    "open_issues_count": 276,
-    "forks_count": 2181
+    "stargazers_count": 14136,
+    "open_issues_count": 280,
+    "forks_count": 2185
   },
   {
     "full_name": "matplotlib/matplotlib",
-    "stargazers_count": 23574,
-    "open_issues_count": 1469,
-    "forks_count": 8596
+    "stargazers_count": 23625,
+    "open_issues_count": 1475,
+    "forks_count": 8599
   },
   {
     "full_name": "lgarron/folderify",
@@ -79,38 +79,38 @@
   },
   {
     "full_name": "jupyter/jupyter",
-    "stargazers_count": 15362,
+    "stargazers_count": 15365,
     "open_issues_count": 51,
-    "forks_count": 4566
+    "forks_count": 4567
   },
   {
     "full_name": "dylanaraps/pure-bash-bible",
-    "stargazers_count": 41706,
+    "stargazers_count": 41707,
     "open_issues_count": 62,
-    "forks_count": 3651
+    "forks_count": 3652
   },
   {
     "full_name": "spaceship-prompt/spaceship-prompt",
-    "stargazers_count": 20616,
+    "stargazers_count": 20615,
     "open_issues_count": 130,
-    "forks_count": 971
+    "forks_count": 969
   },
   {
     "full_name": "ryanoasis/nerd-fonts",
-    "stargazers_count": 65354,
+    "stargazers_count": 65388,
     "open_issues_count": 36,
-    "forks_count": 3983
+    "forks_count": 3986
   },
   {
     "full_name": "google/zx",
-    "stargazers_count": 45876,
-    "open_issues_count": 45,
-    "forks_count": 1341
+    "stargazers_count": 45880,
+    "open_issues_count": 47,
+    "forks_count": 1339
   },
   {
     "full_name": "ohmyzsh/ohmyzsh",
-    "stargazers_count": 191013,
-    "open_issues_count": 115,
+    "stargazers_count": 191136,
+    "open_issues_count": 91,
     "forks_count": 27040
   },
   {
@@ -121,38 +121,38 @@
   },
   {
     "full_name": "warpdotdev/warp",
-    "stargazers_count": 66200,
-    "open_issues_count": 5617,
-    "forks_count": 5814
+    "stargazers_count": 66212,
+    "open_issues_count": 5632,
+    "forks_count": 5817
   },
   {
     "full_name": "MidnightCommander/mc-old",
-    "stargazers_count": 2616,
+    "stargazers_count": 2617,
     "open_issues_count": 26,
     "forks_count": 507
   },
   {
     "full_name": "starship/starship",
-    "stargazers_count": 61059,
-    "open_issues_count": 1071,
-    "forks_count": 2905
+    "stargazers_count": 61171,
+    "open_issues_count": 1073,
+    "forks_count": 2899
   },
   {
     "full_name": "charmbracelet/glow",
-    "stargazers_count": 28281,
-    "open_issues_count": 272,
-    "forks_count": 833
+    "stargazers_count": 28345,
+    "open_issues_count": 278,
+    "forks_count": 842
   },
   {
     "full_name": "openseadragon/openseadragon",
-    "stargazers_count": 3544,
-    "open_issues_count": 470,
-    "forks_count": 706
+    "stargazers_count": 3545,
+    "open_issues_count": 471,
+    "forks_count": 709
   },
   {
     "full_name": "inaturalist/inaturalist",
-    "stargazers_count": 878,
-    "open_issues_count": 578,
+    "stargazers_count": 880,
+    "open_issues_count": 577,
     "forks_count": 240
   },
   {
@@ -175,8 +175,8 @@
   },
   {
     "full_name": "jamiebuilds/the-super-tiny-compiler",
-    "stargazers_count": 28552,
+    "stargazers_count": 28550,
     "open_issues_count": 16,
-    "forks_count": 2837
+    "forks_count": 2838
   }
 ]
